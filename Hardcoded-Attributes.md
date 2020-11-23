@@ -6,6 +6,8 @@ You will find the attributes which have **their full name fixed** listed here.
 
 | Attribute | Type | Usage | Defaults |
 |-|-|-|-|
+| PLAYER\_ITEM\_QUANTITY | Entity | Adds atop mob item quantity | 0.0 |
+| PLAYER\_ITEM\_FORTUNE | Entity | Adds atop mob item rarity | 0.0 |
 | EXP\_GAIN\_RATE | Entity | Multiplier to experience gained | 1.0 |
 | EXP\_GIVE\_RATE | Entity | Multiplier to experience given | 1.0 |
 | AFFIXEXPANSION | Entity | Multiplier to effects of affixes | 1.0 |
