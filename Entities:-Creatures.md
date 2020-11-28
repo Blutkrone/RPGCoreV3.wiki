@@ -166,7 +166,7 @@ Due to technical reasons, the only way to reliably add custom sounds was to stri
 
 Sounds are written in one line, like following:
 
-Repeating Sound: `<repeats> <delay> <interval> <sound> <pitch> <volume> <cooldown>`  
-Single Sound: `<repeats> <delay> <interval> <sound> <pitch> <volume> <cooldown> <interval> <chance>`
+Single Sound: `<repeats> <delay> <interval> <sound> <pitch> <volume> <cooldown>`  
+Repeat Sound: `<repeats> <delay> <interval> <sound> <pitch> <volume> <cooldown> <interval> <chance>`
 
 The repeats/delay/interval can be skipped, defaulting to 1.
