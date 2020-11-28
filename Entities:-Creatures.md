@@ -28,7 +28,7 @@ RPGCore mobs also are affected by potion effects. Invisibility will cause them t
 | attributes | attribute list | a list of attribute modifiers applied | |
 | skills | [section](https://github.com/Blutkrone/RPGCoreV3/wiki/EntityModule:-Creatures#skills) | either a custom skill or some linked skills | |
 | spawn-egg | [section](https://github.com/Blutkrone/RPGCoreV3/wiki/EntityModule:-Creatures#spawnegg) | an item configuration for an itemized spawning egg | |
-| sounds | section | A section for custom sounds, mutes all default sounds of the mob | |
+| sounds | [section](https://github.com/Blutkrone/RPGCoreV3/wiki/EntityModule:-Creatures#sounds) | A section for custom sounds, mutes all default sounds of the mob | |
 
 ## Special Note: Tags
 
@@ -136,3 +136,37 @@ This is an complete item configuration, see [[Items: Items]] for further details
 | | | | |
 | custom-tags.spawn-egg-level | integer | level of the spawned mob | |
 | custom-tags.spawn-egg-id | string | the mob id, will be force written | |
+
+## Sounds 
+
+Due to technical reasons, the only way to reliably add custom sounds was to strip away **every** default sound of a mob. Minecraft does not permit to override sounds partially. If you set the section, it'll mute all default sounds.
+
+| Option | Type | Description |
+|-|-|-|
+| | | |
+| sounds.ambient | repeating sound | while mob is alive |
+| sounds.strolling | repeating sound | while mob strolls without target |
+| sounds.engaged | repeating sound | while mob is engaged in combat |
+| sounds.damaged | single sound | when mob takes damage |
+| sounds.spawned | single sound | when mob spawns |
+| sounds.death | single sound | when mob dies |
+| sounds.discover_target | single sound | change from no target to a target |
+| sounds.change_target | single sound | change from target to target |
+| sounds.lose_target | single sound | change from target to no target |
+| sounds.leap_melee | single sound | when mob does a leap melee attack |
+| sounds.attack_melee | single sound | when mob does a normal melee attack |
+| sounds.prepare_spell | single sound | when mob ticks to prepare a spell |
+| sounds.cast_spell | single sound | when mob successfully casts a spell |
+| sounds.prepare_bow | single sound | when mob ticks to prepare a bow attack |
+| sounds.shoot_bow | single sound | when mob successfully shoots a bow |
+| sounds.strike_melee | single sound | when mob successfully deals a melee attack |
+| sounds.strike_bow | single sound | when mob successfully deals a bow attack |
+
+### Sound Configuration
+
+Sounds are written in one line, like following:
+
+Repeating Sound: "<repeats> <delay> <interval> <sound> <pitch> <volume>"  
+Single Sound: "<repeats> <delay> <interval> <sound> <pitch> <volume> <interval> <chance>"
+
+The repeats/delay/interval can be skipped, defaulting to 1.
