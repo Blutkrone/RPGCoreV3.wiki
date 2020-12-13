@@ -1,5 +1,5 @@
 Welcome to the RPGCoreV3 wiki!
 
-== [https://www.dropbox.com/s/kjz93y5ob3az2xp/CraftRPGCore_3_8_38_13_minecraft_1_16_4.zip?dl=1 Download Advanced Configurations (Updated 3.8.38.13-FINAL)]==
+== [https://www.dropbox.com/s/z622rrl56yl5lct/CraftRPGCore_3_8_38_16_minecraft_1_16_4.zip?dl=1 Download Advanced Configurations (Updated 3.8.38.16-FINAL)]==
 
 Should you have gotten familiar with RPGCore, and are looking to see how far it can be pushed, you may use these as your configurations. This is a huge repository of skills, items, materials, consumables etc that are sufficient to make a server on its own. 
