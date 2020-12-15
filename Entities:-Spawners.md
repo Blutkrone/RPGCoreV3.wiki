@@ -38,11 +38,12 @@ If you want mobs to spawn at the bottom of liquid use the "**FLOODED**" required
 | level-scaling-by-distance | integer | add levels based on distance, use 0 to disable | required |
 | level-scaling-origin | coordinate | center of level scaling control | required |
 | require-state | spawner state | the specific type of a position we want to have | required |
-| deny-spawn-if-failed | targetter list | runs this layered targetter on the mob, despawning if no target remains | required |
+| deny-spawn-if-failed | targetter list | runs this layered targetter on the mob, despawning if no target remains | optional |
 | spawnable-random | weighting | mapping of mob ids to weights, will roll a random mob to spawn | required |
-| region-requirement | string list | worldguard region ids which can apply this spawner, make sure that a 16³ chunk has the same region at all points. | required |
-| block-requirement | section | y-axis offset mapped to materials, empty for dont care | required | 
-| boss-spawns | section | boss spawning confiruation | required |
+| region-requirement | string list | worldguard region ids which can apply this spawner, make sure that a 16³ chunk has the same region at all points. | optional |
+| biome-requirement | [biome](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html) list | if defined can only sample within a given biome | optional |
+| block-requirement | section | y-axis offset mapped to materials, empty for dont care | optional | 
+| boss-spawns | section | boss spawning confiruation | optional |
 
 # Boss Configuration
 
