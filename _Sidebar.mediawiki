@@ -6,6 +6,7 @@ __NOTOC__
 * [[Using Commands]]
 * [[Attribute Syntax]]
 * [[Placeholder Options]]
+* [[Permissions]]
 
 ==== [[Entities]] ====  
 * [[Entities: Creatures]] 
