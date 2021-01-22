@@ -6,7 +6,7 @@ This is an article for developers, not for server creators. It is meant to expla
         AbstractCore.inst().getFriendlyRelation().addNewRelationCheck(new RelationshipCheck() {
             @Override
             public boolean isMatchingRelation(LivingEntity<?> asking, LivingEntity<?> target) {
-                return true;
+                return true; // whether we have this relation.
             }
         });
 ```
