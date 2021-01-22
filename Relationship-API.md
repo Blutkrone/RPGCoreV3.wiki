@@ -1,5 +1,7 @@
 This is an article for developers, not for server creators. It is meant to explain how you can implement the friendly-hostile relationship within rpgcore for external plugins. This can be used by guilds, factions, clans, friends, parties etc.
 
+This is used by certain skills to identify who to target and by mobs to know who to be aggressive towards.
+
 ## Code
 
 ```java
@@ -12,6 +14,8 @@ This is an article for developers, not for server creators. It is meant to expla
 ```
 
 You may also use getHostileRelation instead, note that there is a possibility of LivingEntity#getHandle#getHandle returning null but the getUuid method will never return null. Note that we only need to pass one check for the relationship to be archived.
+
+Please beware that this method call is NOT cached, it should be as optimized as possible.
 
 ## Specific Information
 
