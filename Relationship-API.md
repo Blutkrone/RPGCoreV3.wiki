@@ -5,12 +5,12 @@ This is used by certain skills to identify who to target and by mobs to know who
 ## Code
 
 ```java
-        AbstractCore.inst().getFriendlyRelation().addNewRelationCheck(new RelationshipCheck() {
-            @Override
-            public boolean isMatchingRelation(LivingEntity<?> asking, LivingEntity<?> target) {
-                return true; // whether we have this relation.
-            }
-        });
+AbstractCore.inst().getFriendlyRelation().addNewRelationCheck(new RelationshipCheck() {
+	@Override
+	public boolean isMatchingRelation(LivingEntity<?> asking, LivingEntity<?> target) {
+		return true; // whether we have this relation.
+	}
+});
 ```
 
 You may also use getHostileRelation instead, note that there is a possibility of LivingEntity#getHandle#getHandle returning null but the getUuid method will never return null. Note that we only need to pass one check for the relationship to be archived.
